@@ -403,3 +403,36 @@ footer {
     transition-duration: .01ms !important;
   }
 }
+
+
+/* FileMaker + AI service section */
+.service-cols {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: .85rem;
+  padding: 1.4rem;
+}
+
+.service-cols h3 {
+  font-size: 1.25rem;
+  margin-bottom: .65rem;
+}
+
+.service-cols ol,
+.service-cols ul {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.service-cols li {
+  margin: .35rem 0;
+}
+
+.service-cols p {
+  margin-top: 0;
+}
+
+.service-note {
+  color: var(--muted);
+  font-size: 1rem;
+}
