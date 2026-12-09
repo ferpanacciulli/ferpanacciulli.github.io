@@ -436,3 +436,35 @@ footer {
   color: var(--muted);
   font-size: 1rem;
 }
+
+
+/* Botón de contacto y lista de cursos */
+.btn-contact {
+  display: inline-block;
+  margin-top: .5rem;
+  padding: .6rem 1.2rem;
+  border-radius: .5rem;
+  background: var(--pad);
+  color: #101820;
+  font-family: var(--head);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.btn-contact:hover {
+  filter: brightness(.95);
+}
+
+.btn-contact:focus-visible {
+  outline: 3px solid var(--trace);
+  outline-offset: 3px;
+}
+
+.course-list {
+  margin: 0 0 1.25rem;
+  padding-left: 1.1rem;
+}
+
+.course-list li {
+  margin: .35rem 0;
+}
