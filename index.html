@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fernando Panacciulli – Desarrollador de Software</title>
+<meta name="description" content="Desarrollador backend con más de trece años de experiencia en Java, Spring Boot, SQL y FileMaker. Buenos Aires, Argentina.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F3F5F4; --ink:#101820; --muted:#55626B; --trace:#0E6B63; --pad:#D99A00; --line:#CBD3D0; --card:#FFFFFF;
+  --head:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+  --body:"Source Serif 4",Georgia,"Times New Roman",serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{--paper:#0F1719; --ink:#E8EEEC; --muted:#9AA9A6; --trace:#3FC1B0; --pad:#F0B429; --line:#27353A; --card:#162126;}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.125rem/1.65 var(--body)}
+a{color:var(--trace)}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--pad);outline-offset:3px}
+.wrap{max-width:46rem;margin:0 auto;padding:0 1.25rem}
+h1,h2,h3{font-family:var(--head);line-height:1.1;margin:0}
+header.top{padding:4.5rem 0 3rem}
+.hero{display:flex;gap:1.5rem;align-items:center;justify-content:space-between;flex-wrap:wrap}
+h1{font-size:clamp(2.6rem,8vw,4.6rem);font-weight:700;letter-spacing:-.03em}
+.lead{max-width:34rem;margin:1.25rem 0 0;color:var(--muted)}
+.photo{width:9rem;height:9rem;border-radius:50%;object-fit:cover;border:3px solid var(--trace)}
+nav.links{display:flex;gap:1.25rem;flex-wrap:wrap;margin-top:1.75rem;font-family:var(--head);font-weight:500}
+section{padding:2.5rem 0}
+h2{font-size:1.9rem;font-weight:700;letter-spacing:-.02em;margin-bottom:1.5rem}
+
+/* Trayectoria: una pista de circuito con un pad por cada etapa */
+.track{list-style:none;margin:0;padding:0 0 0 2.25rem;position:relative}
+.track::before{content:"";position:absolute;left:.55rem;top:.6rem;bottom:.6rem;width:3px;background:var(--trace);border-radius:2px}
+.track>li{position:relative;padding-bottom:2.25rem}
+.track>li:last-child{padding-bottom:0}
+.track>li::before{content:"";position:absolute;left:-2.25rem;top:.45rem;width:1.1rem;height:1.1rem;border-radius:50%;background:var(--paper);border:3px solid var(--trace)}
+.track>li.now::before{background:var(--pad);border-color:var(--pad)}
+.when{font-family:var(--head);font-size:.95rem;color:var(--muted);margin:0 0 .2rem}
+.track h3{font-size:1.3rem;font-weight:700}
+.role{margin:.1rem 0 .5rem;font-style:italic;color:var(--muted)}
+.track ul{margin:.4rem 0 0;padding-left:1.1rem}
+.track li li{margin:.15rem 0}
+.sub{margin-top:.9rem}
+.sub .when{margin-bottom:0}
+
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;margin:0;padding:0}
+.chips li{font-family:var(--head);font-weight:500;font-size:.95rem;padding:.3rem .8rem;border:1.5px solid var(--trace);border-radius:999px}
+.cols{display:grid;gap:2rem}
+@media(min-width:44rem){.cols{grid-template-columns:1fr 1fr}}
+.cols h3{font-size:1.2rem;margin-bottom:.6rem}
+.cols ul{margin:0;padding-left:1.1rem}
+.empty{border:2px dashed var(--line);border-radius:.6rem;padding:1.5rem;color:var(--muted)}
+.empty strong{display:block;font-family:var(--head);color:var(--ink);margin-bottom:.25rem}
+footer{border-top:1px solid var(--line);margin-top:2rem;padding:2rem 0 3rem;color:var(--muted);font-size:1rem}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="top">
+  <div class="hero">
+    <div>
+      <h1>Fernando Panacciulli</h1>
+      <p class="lead">Desarrollador de software en Buenos Aires. Empecé armando y reparando equipos en 2013 y hoy construyo aplicaciones backend con Java, Spring Boot y SQL.</p>
+    </div>
+    <!-- Poné tu foto como foto.jpg junto a este archivo. Si no existe, se oculta sola. -->
+    <img class="photo" src="foto.jpg" alt="Retrato de Fernando Panacciulli" onerror="this.remove()">
+  </div>
+  <nav class="links" aria-label="Secciones y contacto">
+    <a href="#trayectoria">Trayectoria</a>
+    <a href="#proyectos">Proyectos</a>
+    <a href="#ia-seguridad">IA y seguridad</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+</header>
+
+<main>
+<section id="trayectoria">
+  <h2>Trayectoria</h2>
+  <ol class="track">
+    <li class="now">
+      <p class="when">Enero 2026 – actualidad</p>
+      <h3>Band Of Coders</h3>
+      <p class="role">Desarrollador de Software</p>
+      <ul>
+        <li>Desarrollo y mantenimiento de aplicaciones en FileMaker, Java, SQL y React.</li>
+        <li>Uso de Claude, Copilot, ChatGPT y OpenCode para desarrollar, revisar y resolver problemas.</li>
+      </ul>
+    </li>
+    <li>
+      <p class="when">Febrero 2023 – enero 2026</p>
+      <h3>Amdocs</h3>
+      <p class="role">Desarrollador de Software</p>
+      <ul>
+        <li>Desarrollo y mantenimiento de aplicaciones backend en Java y SQL.</li>
+        <li>Optimización de consultas y administración de bases de datos.</li>
+        <li>Administración de sistemas UNIX.</li>
+        <li>Incorporé Copilot, Claude y ChatGPT al flujo de trabajo diario.</li>
+      </ul>
+    </li>
+    <li>
+      <p class="when">Julio 2021 – febrero 2023</p>
+      <h3>IBM</h3>
+      <p class="role">Desarrollador de Software</p>
+      <ul>
+        <li>Aplicaciones middleware en Java con Spring Boot.</li>
+        <li>Integración de sistemas mediante APIs REST.</li>
+      </ul>
+    </li>
+    <li>
+      <p class="when">Abril 2014 – julio 2021</p>
+      <h3>SAGAI</h3>
+      <p class="role">De Junior a Senior en siete años</p>
+      <div class="sub">
+        <p class="when">2019 – 2021 · Desarrollador Senior</p>
+        <ul>
+          <li>Coordinación de un equipo de desarrollo.</li>
+          <li>Diseño e implementación de aplicaciones y sistemas.</li>
+          <li>Administración de servidores y máquinas virtuales.</li>
+          <li>Seguridad de aplicaciones y testing de vulnerabilidades.</li>
+          <li>Reportes y monitoreo.</li>
+        </ul>
+      </div>
+      <div class="sub">
+        <p class="when">2017 – 2019 · Desarrollador Semi-Senior</p>
+        <ul>
+          <li>Desarrollo de aplicaciones y mantenimiento de bases de datos.</li>
+          <li>Entornos virtualizados e integración con APIs.</li>
+          <li>Soporte técnico y testing funcional y de seguridad.</li>
+        </ul>
+      </div>
+      <div class="sub">
+        <p class="when">2014 – 2017 · Desarrollador Junior</p>
+        <ul>
+          <li>Aplicaciones en FileMaker, gestión de bases de datos y testing.</li>
+          <li>Soporte a usuarios finales.</li>
+        </ul>
+      </div>
+    </li>
+    <li>
+      <p class="when">Abril 2013 – abril 2014</p>
+      <h3>Pro-Soft</h3>
+      <p class="role">Soporte IT</p>
+      <ul>
+        <li>Soporte técnico de relojes biométricos, cámaras IP y PCs.</li>
+        <li>Armado y configuración de equipos, atención al cliente y post-venta.</li>
+      </ul>
+    </li>
+  </ol>
+</section>
+
+<section id="stack">
+  <h2>Tecnologías</h2>
+  <ul class="chips">
+    <li>Java</li><li>Spring Boot</li><li>Python</li><li>React</li><li>C#</li>
+    <li>SQL</li><li>FileMaker Pro</li><li>APIs REST</li><li>UNIX</li>
+  </ul>
+</section>
+
+<section id="proyectos">
+  <h2>Proyectos</h2>
+  <!-- Reemplazá este bloque por tus proyectos, sitios y juegos. Copiá un <article> por cada uno. -->
+  <div class="empty">
+    <strong>Acá van mis proyectos</strong>
+    Aplicaciones web, herramientas y juegos, cada uno con su descripción, tecnologías y enlace.
+  </div>
+</section>
+
+<section id="ia-seguridad">
+  <div class="cols">
+    <div>
+      <h2>Inteligencia artificial</h2>
+      <ul>
+        <li>Uso diario de Copilot, Claude, ChatGPT y OpenCode como agente de programación.</li>
+        <li>IA generativa de imágenes (Stable Diffusion, ComfyUI), video (ComfyUI) y música (Suno, Stable Audio 3).</li>
+        <li>Chatbot de Telegram que genera imágenes y canciones.</li>
+        <li>Curso “De 0 a Agentes” y otros de IA.</li>
+      </ul>
+    </div>
+    <div>
+      <h2>Seguridad informática</h2>
+      <ul>
+        <li>Introduction to Cybersecurity, Cisco Networking Academy.</li>
+        <li>Curso de HackerMentor y otros de seguridad.</li>
+        <li>Práctica constante con máquinas de Hack The Box y TryHackMe.</li>
+        <li>Advent of Cyber todos los años desde 2020.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="educacion">
+  <h2>Formación</h2>
+  <div class="cols">
+    <div>
+      <h3>Estudios</h3>
+      <ul>
+        <li>Ingeniería en Computación, UNTREF (cursando).</li>
+        <li>Técnico Electrónico, ECEA (2011).</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Cursos e idiomas</h3>
+      <ul>
+        <li>Liderazgo y Coaching, Universidad de Palermo.</li>
+        <li>Redacción Corporativa, Capacitarte UBA.</li>
+        <li>Creación de Videojuegos, Escuela Da Vinci.</li>
+        <li>Inglés C2 (Proficiency). Español nativo.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="contacto">
+  <h2>Contacto</h2>
+  <p>Escribime por correo o encontrame en estas redes.</p>
+  <nav class="links" aria-label="Contacto">
+    <a href="mailto:ferpanacciulli@gmail.com">ferpanacciulli@gmail.com</a>
+    <a href="https://www.linkedin.com/in/fernando-panacciulli-151528208/" rel="me noopener">LinkedIn</a>
+    <a href="https://github.com/ferpanacciulli" rel="me noopener">GitHub</a>
+  </nav>
+</section>
+</main>
+
+<footer>© 2026 Fernando Panacciulli · Buenos Aires, Argentina</footer>
+</div>
+</body>
+</html>
