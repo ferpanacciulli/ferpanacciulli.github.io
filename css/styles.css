@@ -468,3 +468,8 @@ footer {
 .course-list li {
   margin: .35rem 0;
 }
+
+
+.project-visual.music {
+  background: linear-gradient(135deg, #30245D, #7656A8);
+}
